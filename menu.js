@@ -1,0 +1,26 @@
+var data = {
+  tradicionais: [
+    ["Café", "mais vendido 🔥", 7],
+    ["Ovomaltine", "o que mais gostam 💕", 7],
+    ["Doce de Leite", "", 7],
+    ["Ninho", "", 7],
+    ["Coco Queimado", "", 7],
+    ["Paçoca", "", 7],
+    ["Prestígio", "", 7],
+    ["Cupuaçu", "", 7],
+    ["Maracujá", "chocolate meio amargo", 7],
+    ["Snickers", "lançamento ✨", 7]
+  ],
+  especiais: [
+    ["Limão", "", 9],
+    ["Maracujá", "", 9],
+    ["Kinder Bueno", "lançamento ✨", 9]
+  ],
+  palha: [
+    ["Palha Italiana", "tradicional, cremosa, ingredientes selecionados", 7]
+  ],
+  semGluten: [
+    ["Mini Alfajor Sem Glúten", "mín. 6 unidades • sob encomenda", 4]
+  ],
+  saboresSemGluten: ["Limão", "Ninho", "Maracujá", "Café", "Doce de Leite", "Paçoca", "Prestígio", "Coco", "Cupuaçu"]
+};
