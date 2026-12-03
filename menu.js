@@ -4,7 +4,7 @@ var data = {
     ["Ovomaltine", "o que mais gostam 💕", 7, "Captura de tela 2026-12-02 212956.png"],
     ["Doce de Leite", "", 7, "Captura de tela 2026-12-02 212855.png"],
     ["Ninho", "", 7, "Captura de tela 2026-12-02 212838.png"],
-    ["Coco Queimado", "", 7],
+    ["Coco Queimado", "", 7, "Captura de tela 2026-12-03 125706.png"],
     ["Paçoca", "", 7, "Captura de tela 2026-12-02 212812.png"],
     ["Prestígio", "", 7],
     ["Cupuaçu", "", 7, "Captura de tela 2026-12-02 212943.png"],
