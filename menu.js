@@ -1,6 +1,6 @@
 var data = {
   tradicionais: [
-    ["Café", "mais vendido 🔥", 7],
+    ["Café", "mais vendido 🔥", 7, "Captura de tela 2026-12-02 212906.png"],
     ["Ovomaltine", "o que mais gostam 💕", 7],
     ["Doce de Leite", "", 7, "Captura de tela 2026-12-02 212855.png"],
     ["Ninho", "", 7, "Captura de tela 2026-12-02 212838.png"],
