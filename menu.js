@@ -3,7 +3,7 @@ var data = {
     ["Café", "mais vendido 🔥", 7],
     ["Ovomaltine", "o que mais gostam 💕", 7],
     ["Doce de Leite", "", 7],
-    ["Ninho", "", 7],
+    ["Ninho", "", 7, "Captura de tela 2026-12-02 212838.png"],
     ["Coco Queimado", "", 7],
     ["Paçoca", "", 7, "Captura de tela 2026-12-02 212812.png"],
     ["Prestígio", "", 7],
