@@ -14,7 +14,7 @@ var data = {
   especiais: [
     ["Limão", "", 9, "Captura de tela 2026-12-02 212917.png"],
     ["Maracujá", "", 9],
-    ["Kinder Bueno", "lançamento ✨", 9]
+    ["Kinder Bueno", "lançamento ✨", 9, "Captura de tela 2026-12-02 213025.png"]
   ],
   palha: [
     ["Palha Italiana", "tradicional, cremosa, ingredientes selecionados", 7]
