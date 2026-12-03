@@ -81,6 +81,7 @@
     .item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; box-shadow: 0 3px 12px rgba(201,138,121,.1); transition: transform .2s ease, box-shadow .2s ease }
     .item:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(201,138,121,.18) }
     .item .esq { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0 }
+    .item .foto { width: 58px; height: 58px; border-radius: 14px; object-fit: cover; flex: none; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(201,138,121,.18) }
     .item .nome-wrap { flex: 1; min-width: 0 }
     .item .nome { font-weight: 700; font-size: 16.5px; color: var(--ink) }
     .item .desc { color: var(--muted); font-size: 12.5px }
@@ -312,10 +313,15 @@
       var box = document.getElementById(id);
       if (!box || !list) return;
       list.forEach(function (it, i) {
-        var n = it[0], sub = it[1] || "", preco = it[2];
+        var n = it[0], sub = it[1] || "", preco = it[2], foto = it[3] || "";
         var key = keyOf(cat, i);
         var card = document.createElement("div"); card.className = "item reveal";
         var esq = document.createElement("div"); esq.className = "esq";
+        if (foto) {
+          var img = document.createElement("img"); img.className = "foto";
+          img.src = encodeURI(foto); img.alt = n; img.loading = "lazy";
+          esq.appendChild(img);
+        }
         var wrap = document.createElement("div"); wrap.className = "nome-wrap";
         var nm = document.createElement("div"); nm.className = "nome"; nm.textContent = n;
         wrap.appendChild(nm);
