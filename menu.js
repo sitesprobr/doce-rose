@@ -8,12 +8,12 @@ var data = {
     ["Paçoca", "", 7, "Captura de tela 2026-12-02 212812.png"],
     ["Prestígio", "", 7, "Captura de tela 2026-12-03 125718.png"],
     ["Cupuaçu", "", 7, "Captura de tela 2026-12-02 212943.png"],
-    ["Maracujá", "chocolate meio amargo", 7, "Captura de tela 2026-12-02 212927.png"],
+    ["Maracujá", "chocolate meio amargo", 7, "Captura de tela 2026-12-02 213033.png"],
     ["Snickers", "lançamento ✨", 7, "Captura de tela 2026-12-02 213007.png"]
   ],
   especiais: [
     ["Limão", "", 9, "Captura de tela 2026-12-02 212917.png"],
-    ["Maracujá", "chocolate branco", 9, "Captura de tela 2026-12-02 213033.png"],
+    ["Maracujá", "chocolate branco", 9, "Captura de tela 2026-12-02 212927.png"],
     ["Kinder Bueno", "lançamento ✨", 9, "Captura de tela 2026-12-02 213025.png"]
   ],
   palha: [
