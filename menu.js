@@ -12,7 +12,7 @@ var data = {
     ["Snickers", "lançamento ✨", 7]
   ],
   especiais: [
-    ["Limão", "", 9],
+    ["Limão", "", 9, "Captura de tela 2026-12-02 212917.png"],
     ["Maracujá", "", 9],
     ["Kinder Bueno", "lançamento ✨", 9]
   ],
