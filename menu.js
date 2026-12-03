@@ -17,7 +17,11 @@ var data = {
     ["Kinder Bueno", "lançamento ✨", 9, "Captura de tela 2026-12-02 213025.png"]
   ],
   palha: [
-    ["Palha Italiana", "tradicional, cremosa, ingredientes selecionados", 7]
+    ["Palha Italiana Tradicional", "cremosa, ingredientes selecionados", 7],
+    ["Palha Italiana de Ninho", "", 7],
+    ["Palha Italiana de Café", "", 7],
+    ["Palha Italiana de Kinder Bueno", "", 7],
+    ["Palha Italiana de Snickers", "", 7]
   ],
   semGluten: [
     ["Mini Alfajor Sem Glúten", "mín. 6 unidades • sob encomenda", 4]
