@@ -7,7 +7,7 @@ var data = {
     ["Coco Queimado", "", 7],
     ["Paçoca", "", 7, "Captura de tela 2026-12-02 212812.png"],
     ["Prestígio", "", 7],
-    ["Cupuaçu", "", 7],
+    ["Cupuaçu", "", 7, "Captura de tela 2026-12-02 212943.png"],
     ["Maracujá", "chocolate meio amargo", 7, "Captura de tela 2026-12-02 212927.png"],
     ["Snickers", "lançamento ✨", 7]
   ],
