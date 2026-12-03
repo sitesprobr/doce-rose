@@ -18,7 +18,7 @@ var data = {
   ],
   palha: [
     ["Palha Italiana Tradicional", "cremosa, ingredientes selecionados", 7],
-    ["Palha Italiana de Ninho", "", 7],
+    ["Palha Italiana de Ninho", "", 7, "Captura de tela 2026-12-02 215225.png"],
     ["Palha Italiana de Café", "", 7],
     ["Palha Italiana de Kinder Bueno", "", 7, "Captura de tela 2026-12-02 215149.png"],
     ["Palha Italiana de Snickers", "", 7, "Captura de tela 2026-12-02 215122.png"]
