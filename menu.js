@@ -5,7 +5,7 @@ var data = {
     ["Doce de Leite", "", 7],
     ["Ninho", "", 7],
     ["Coco Queimado", "", 7],
-    ["Paçoca", "", 7],
+    ["Paçoca", "", 7, "Captura de tela 2026-12-02 212812.png"],
     ["Prestígio", "", 7],
     ["Cupuaçu", "", 7],
     ["Maracujá", "chocolate meio amargo", 7],
