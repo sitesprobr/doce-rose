@@ -17,7 +17,7 @@ var data = {
     ["Kinder Bueno", "lançamento ✨", 9, "Captura de tela 2026-12-02 213025.png"]
   ],
   palha: [
-    ["Palha Italiana Tradicional", "cremosa, ingredientes selecionados", 7, "Captura de tela 2026-12-03 144337.png"],
+    ["Palha Italiana Tradicional (Ovomaltine)", "cremosa, ingredientes selecionados", 7, "Captura de tela 2026-12-03 144337.png"],
     ["Palha Italiana de Ninho", "", 7, "Captura de tela 2026-12-02 215225.png"],
     ["Palha Italiana de Café", "", 7, "Captura de tela 2026-12-02 215328.png"],
     ["Palha Italiana de Kinder Bueno", "", 7, "Captura de tela 2026-12-02 215149.png"],
